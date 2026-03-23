@@ -1,0 +1,42 @@
+1. NodeJS ====>>>> Is a runtime environment for JS. Aur ye V8-Engine par bana hai, jo intiallytb Chrome ke liye bana tha.
+
+kuchh logo ko V8-Engine itna chha lga ki unhone Chrome se V8-Engine ki copy nikal ke NodeJS bana diya, jisse ham JS ko bina browser ke ya browser ke alawa bhi kahi aur run kar skte hain. isse NodeJS ka janm hota hai.
+
+========================================================================================================================================
+
+2. npm ====>>>> ye node ki website se packages ko hamare system pe lata hai.
+
+========================================================================================================================================
+
+3. package.json ====>>>> ye ice-creame ke dibbe pe jo incredients likhe hote hain, unki tarah kaam karta hai, node packages ke liye.
+  * "Dependencies" main hoti hain isme, ye btata hai ki Application ke andar kya-kya code hai.
+  * ye "developers' ke liye hoti hai, mainly.
+  * aur ise kabhi delete nahi karna hota, warna "npm error" aayega.
+  
+========================================================================================================================================
+
+4 package-lock.json ====>>>> Ye mainly apne "System" ke liye hoti hai, jaha pe ham apna Applicationchalane wale hain. JSON ke packages ko bahut hi detail me bataya jata hai.
+
+========================================================================================================================================
+
+
+
+
+
+========================================================================================================================================
+
+
+
+========================================================================================================================================
+
+
+========================================================================================================================================
+
+
+
+
+
+
+
+
+
