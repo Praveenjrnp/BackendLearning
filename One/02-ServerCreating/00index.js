@@ -6,7 +6,7 @@ const server = http.createServer((req, res) => {
 
 })   // yha tak just server create hua hai, ab ise run bhi karana hai so==>>
  server.listen(3000, () => {
-    console.log("✅ Server started")
+    console.log("✅ Server started") 
  })
 
 
