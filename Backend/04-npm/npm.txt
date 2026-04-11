@@ -1,0 +1,70 @@
+Node Package Manager ==>
+
+ * NPM understanding
+ * installing and uninstalling anything basics & advanced
+ * node_modules understanding
+ * dependancies
+ * devdependancies
+ * script - understanding default scripts PATH ans custom scripts
+
+
+
+
+==========================================================================================================================================
+
+
+
+
+NPM --> Node Package Manager
+ * Ye ek tool hai jo Node.js ke sath aata hai aur humko third-party libraries (packages) install karne me madad karta hai.
+ * Isme har chij se related pachages hote hain, jaise ki Express.js, React, Lodash, etc.
+
+
+NPM ke do main types of dependencies hote hain:
+1. Dependencies: Ye wo packages hote hain jo production me chahiye hote hain, yani ki jab aapka application run ho raha hota hai.
+2. DevDependencies: Ye wo packages hote hain jo development ke time chahiye hote hain, yani ki jab aap apne code ko develop kar rahe hote hain, lekin production me nahi chahiye hote hain.
+
+
+
+
+==========================================================================================================================================
+
+
+
+ * Installing ==> npm i [package ka naam]
+ * Uninstalling ==> npm uninstall [package ka naam]
+
+ * Installing particular version ==> npm i [package ka naam + @ + version(3.0.1 or any version)]
+
+
+
+==========================================================================================================================================
+
+
+
+ * Dependencies ==>  packages  packages ki dependancies
+ * DevDependencies ==> ye sirf development ke wakt tak kaam aati hain aur jab project ban jayega to in packages ka use nahi hota hai (like :  nodemon etc..)
+
+
+
+
+==========================================================================================================================================
+
+
+
+kayi baar script chalate samay ham diff-diff command likhte hain :
+ * npm start
+ * npm run dev
+
+
+==> start or test --> jab ham node install karte hain to window me ya uske part me ye 2 words (Tables me) mention kar diye hote hain to pahle se hi OS ko us Table se mil jata hai aur 'run' ho JavaScript
+  hai.
+
+
+==> npm run chacha --> aise commands jinhe hamne create kiye hote hain to unke aage '''run''' lagakar batana padta hai ki kya hai... that's why they run. 
+==> ''run'' matlab -> find this in the scripts.
+
+
+
+
+

@@ -1,0 +1,17 @@
+{
+  "name": "04-npm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "00script.js",
+  "scripts": {
+    "start": "node 00script.js",
+    
+    "chacha": "echo\"this is chacha\"",  //ye command "npm run chacha" se run hogi. na ki "npm chacha" se.
+
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

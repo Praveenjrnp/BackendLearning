@@ -12,6 +12,8 @@
  * copyFile
  * rename
  * unlink
+ * rmdir  --> remove directory --> ye sirf blank folder ko delete karta hai, agar usme kuch bhi content hoga to wo delete nahi karega.
+ 
  
  */
 
@@ -48,7 +50,18 @@ fs.rename("myFile.txt", "greet.txt", function(err){
     else console.log("File renamed successfully");
 });
 
+//----------------------------------------------------------------------
+//unlink(path, callback) --> delete the file
+fs.unlink("hello.txt", function(err){
+    if(err) console.log(err);
+    else console.log("File deleted successfully");
+});
 
-
+//----------------------------------------------------------------------
+//rmdir(path, callback) --> remove directory
+fs.rmdir("myFolder", function(err){   //myFolder naame ki folder dlt ho chuki hai aur usme koi content nahi tha. agar usme content hota to wo delete nahi hota, uske liye humein pehle uske andar ke content ko delete karna padta hai and then us folder ko delete karna padta hai.
+    if(err) console.log(err);
+    else console.log("Directory deleted successfully");
+});
 
 

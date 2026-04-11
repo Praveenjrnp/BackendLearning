@@ -1,0 +1,2 @@
+This is my first file created using Node.js
+This is the second line & from this space it is added in the file -->'hey.txt'.
