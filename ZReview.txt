@@ -95,7 +95,39 @@ Control aapke paas hota hai (aap decide karte ho kab use karna hai).
 
 
 
+🔹 Cookies & Session (Simple Language)
 
+👉 Cookies kya hote hain?
+
+Cookies chhoti data file hoti hain jo browser me store hoti hain
+Server user ke browser me data save kar deta hai
+
+🔸 Example:
+👉 Tum kisi website pe login karte ho → wo yaad rakhti hai tumhe
+👉 Ye info cookies me store hoti hai
+
+🔸 Real Life:
+👉 Jaise dukaan wala tumhe pehchan leta hai (tumhari info uske paas hai)
+
+👉 Session kya hota hai?
+
+Session me data server par store hota hai
+Browser me sirf session ID store hoti hai (cookie ke through)
+
+🔸 Example:
+👉 Tum login karte ho → server tumhari info apne paas rakhta hai
+👉 Browser me sirf ek ID save hoti hai
+
+🔸 Real Life:
+👉 Tumhe ek token (ID card) milta hai → asli data office me rakha hota hai
+
+🔹 Main Difference:
+
+Feature                       | Cookies	    |  Session
+--------------------------------------------------------------------------
+Data kahan store hota hai     |	Browser	    |  Server
+Security	                    | Kam secure	|  Zyada secure
+Size	                        | Chhota	    |  Zyada data store ho sakta
 
 
 
