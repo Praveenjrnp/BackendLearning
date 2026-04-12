@@ -1,0 +1,55 @@
+ Express.js Framework :
+ * Introduction to Express.js
+ * Setting up a basic Express application.
+ * Routing.
+ * Middleware.
+ * Request and responce handling.
+ * Error handling.
+
+
+
+ ===============================================================================================================================
+
+ * Express.js hoti kya hai ( Introduction to Express.js) :
+  . Expree.js ek 'npm' package hai.
+  . framework hai.
+  . manages everthing from receiving the requests & giving back the responces.
+  . 
+
+
+=================================================================================================================================
+
+ * Setting up a basic Express application : 
+ . node [script.js]
+ . nodemon [script.js]  -->  nodemon har changes par file ko run kar deta hai server pe.
+
+
+
+=================================================================================================================================
+
+ * Middleware :
+ . Laptop se facebook pe Photo ke liye request bheji---> Internet se travel karke --> Facebook ke Routes pe pahunchega --> fir Responce generate hoga --> fir hame system pe Photo dikhegi. Lekin ham agar chahe to 'Routes' se pahle "Middleware" laga sakte hain.
+ . System se Photo dekhna hai --> Middleware --> Route --> Request --> System pe photo dikhi.
+ . like : ham chahte hain ki "Routes" pe jane se pahle ==> "Hello" print ho.... ye sab "Middleware" me aata hai.
+ . Kisi bhi code ko chalaane se pahle ham kuchh 'work' perform karna chahte hain.
+
+
+=================================================================================================================================
+
+ * Request and responce handling :
+ . Frontend --> Backend --> Frontend
+ 
+
+=================================================================================================================================
+
+ * Error handling :
+ . Express.js ke paas ek special route hai, wo hai hi Error handling ke liye.
+ . that is ====>>>> app.use()    [app.use(function(req, res, next){.....})]
+
+
+=================================================================================================================================
+
+
+
+
+

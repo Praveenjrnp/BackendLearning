@@ -48,7 +48,41 @@ kuchh logo ko V8-Engine itna chha lga ki unhone Chrome se V8-Engine ki copy nika
 
 ========================================================================================================================================
 
+🔹 Que 7: Framework vs Library
 
+👉 Framework:
+Framework aapko batata hai kaise kaam karna hai (flow control).
+Aapko uske rules follow karne padte hain. Ye Inversion of Control follow karta hai (framework aapko control karta hai).
+
+🔸 Points:
+ . Pre-defined structure hota hai
+ . Flow framework decide karta hai
+ . Aap uske andar code likhte ho
+ . Less freedom, more guidance
+
+🔸 Examples:
+ . Angular
+ . Django
+ . Spring
+--------------------------------------------------------------------
+👉 Library:
+Library ek tool hoti hai jise aap jab chahe use kar sakte ho.
+Control aapke paas hota hai (aap decide karte ho kab use karna hai).
+
+🔸 Points:
+ . Aap flow control karte ho
+ . Sirf specific kaam ke liye use hoti hai
+ . More freedom
+ . Call when needed
+
+🔸 Examples:
+ . React
+ . jQuery
+ . Lodash
+
+🔹 Simple Line Difference:
+👉 Framework = “Framework calls you”
+👉 Library = “You call the library”
 
 
 
